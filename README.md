@@ -87,9 +87,15 @@
 -->
 
 ## 📈 GitHub Stats
-<div align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=ilhmlnaa&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=algolia&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs?username=ilhmlnaa&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=algolia&hide_border=false&order=2" height="150" alt="languages graph"  />
-</div>
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=ilhmlnaa&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0d1117" width="48%" alt="GitHub Stats" />
+  <img src="https://streak-stats.demolab.com/?user=ilhmlnaa&theme=tokyonight&hide_border=true&background=0d1117&ring=7aa2f7&fire=bb9af7&currStreakLabel=7dcfff" width="50%" alt="GitHub Streak" />
+</p>
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ilhmlnaa&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0d1117" width="33%" alt="Top Languages" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ilhmlnaa&bg_color=0d1117&color=7aa2f7&line=bb9af7&point=f7768e&area=true&hide_border=true&height=335" width="65%" alt="Activity Graph" />
+</p>
+
 
 ###
